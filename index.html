@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce las instalaciones, membresías y entrenamientos de GymPersons">
+
+    <title>GymPersons | Gimnasio</title>
+
+    <link rel="icon" href="assets/Imagenes/logo.png">
+    <link rel="stylesheet" href="gymPersons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script defer src="gymPersons.js"></script>
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <a class="logo" href="index.html">
+            GYM<span>PERSONS</span>
+        </a>
+
+        <button id="boton_menu" aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="membresias.html">Membresías</a>
+            <a href="#instructores">Instructores</a>
+            <a href="#instalaciones">Instalaciones</a>
+            <a href="#horarios">Horarios</a>
+            <a href="#primeros_pasos">Guía</a>
+            <a href="#musculos">Ejercicios</a>
+            <a href="#rutinas">Rutinas</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="inicio" id="inicio">
+
+            <div>
+
+                <span class="etiqueta">
+                    FUERZA · DISCIPLINA · CONSTANCIA
+                </span>
+
+                <h1>
+                    Entrena hoy<br>
+                    <span>Supera tus límites</span>
+                </h1>
+
+                <p>
+                    Encuentra un espacio para mejorar tu condición física,
+                    desarrollar fuerza y alcanzar tus objetivos
+                </p>
+
+                <a class="boton" href="membresias.html">
+                    Conoce nuestras membresías
+                </a>
+
+                <a class="boton_secundario" href="#rutinas">
+                    Explorar rutinas
+                </a>
+
+            </div>
+
+            <img src="assets/Imagenes/logo.png" alt="Logotipo de GymPersons">
+
+        </section>
+
+        <section id="nosotros">
+
+            <h2>Quiénes somos</h2>
+
+            <p>
+                GymPersons es un gimnasio enfocado en el entrenamiento
+                de fuerza y el bienestar físico
+            </p>
+
+            <div class="tarjetas dos">
+
+                <article>
+
+                    <h3>Misión</h3>
+
+                    <p>
+                        Ofrecer un espacio de entrenamiento seguro y accesible
+                        que fomente hábitos saludables
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Visión</h3>
+
+                    <p>
+                        Construir una comunidad que valore la disciplina,
+                        el respeto y la mejora continua
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="alterna" id="planes">
+
+            <div class="resumen_membresias">
+
+                <i class="fa-solid fa-dumbbell"></i>
+
+                <h2>Nuestras membresías</h2>
+
+                <p>
+                    Contamos con diferentes planes de entrenamiento
+                    diseñados para adaptarse a tus objetivos,
+                    necesidades y presupuesto
+                </p>
+
+                <a class="boton" href="membresias.html">
+                    Ver planes y precios
+                </a>
+
+            </div>
+
+        </section>
+
+        <section id="instructores">
+
+            <h2>Instructores</h2>
+
+            <p>
+                Conoce al equipo que te ayudará a alcanzar tus objetivos
+            </p>
+
+            <div class="tarjetas">
+
+                <article>
+
+                    <div class="foto" data-foto="Jato.jpeg">
+                        Foto del instructor
+                    </div>
+
+                    <h3>José Alejandro Tun Osalde</h3>
+
+                </article>
+
+                <article>
+
+                    <div class="foto" data-foto="Gael.jpeg">
+                        Foto del instructor
+                    </div>
+
+                    <h3>Gael Alejandro Tun Muñoz</h3>
+
+                </article>
+
+                <article>
+
+                    <div class="foto" data-foto="Uri.jpeg">
+                        Foto del instructor
+                    </div>
+
+                    <h3>Uriel Alejandro Tun Muñoz</h3>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="alterna" id="instalaciones">
+
+            <h2>Instalaciones y actividades</h2>
+
+            <div class="tarjetas">
+
+                <article>
+
+                    <div class="foto" data-foto="Gym_1.png">
+                        Foto del área de pesas
+                    </div>
+
+                    <h3>Musculación</h3>
+
+                    <p>Pesas libres y máquinas de fuerza</p>
+
+                </article>
+
+                <article>
+
+                    <div class="foto" data-foto="Gym_2.png">
+                        Foto del área de cardio
+                    </div>
+
+                    <h3>Cardio</h3>
+
+                    <p>Entrenamiento cardiovascular</p>
+
+                </article>
+
+                <article>
+
+                    <div class="foto" data-foto="Gym_3.png">
+                        Foto del área funcional
+                    </div>
+
+                    <h3>Entrenamiento funcional</h3>
+
+                    <p>Ejercicios de movilidad y resistencia</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="horarios">
+
+            <h2>Horarios de atención</h2>
+
+            <div class="tarjetas">
+
+                <article>
+                    <h3>Lunes a viernes</h3>
+                    <p>6:00 am - 10:00 pm</p>
+                </article>
+
+                <article>
+                    <h3>Sábado</h3>
+                    <p>7:00 am - 4:00 pm</p>
+                </article>
+
+                <article>
+                    <h3>Domingo</h3>
+                    <p>8:00 am - 4:00 pm</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="seccion alterna" id="primeros_pasos">
+
+            <div class="titulo_seccion">
+
+                <span>INTRODUCCIÓN</span>
+
+                <h2>Básico</h2>
+
+                <p>Todo lo que necesitas saber antes de comenzar</p>
+
+            </div>
+
+            <div class="tarjetas">
+
+                <article>
+
+                    <h3>Define tu objetivo</h3>
+
+                    <p>
+                        Decide si quieres ganar músculo, mejorar tu
+                        fuerza, aumentar tu resistencia o simplemente
+                        tener una mejor salud. Es importante tener
+                        un objetivo, porque de eso dependerá el tipo
+                        de entrenamiento que quieras llevar
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Organiza tus días</h3>
+
+                    <p>
+                        Comienza entrenando de 3 a 4 días por semana
+                        de manera ligera. Cuando tu cuerpo se acostumbre,
+                        podrás ir aumentando el peso poco a poco.
+                        La constancia es clave para progresar
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Aprende la técnica</h3>
+
+                    <p>
+                        Antes de entrenar al fallo, asegúrate de aprender
+                        correctamente la técnica de cada ejercicio,
+                        porque si no lo haces podrías lesionarte.
+                        Algunas lesiones pueden llegar a tener
+                        consecuencias a largo plazo
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Registra tu progreso</h3>
+
+                    <p>
+                        Anota los ejercicios, pesos y repeticiones
+                        que realizas para llevar un registro de tus avances.
+                        Si algún día se te olvida cuánto peso cargabas,
+                        solamente tendrás que revisar tus anotaciones
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="seccion" id="musculos">
+
+            <div class="titulo_seccion">
+
+                <span>ENTRENAMIENTO</span>
+
+                <h2>Grupos musculares</h2>
+
+                <p>
+                    Selecciona un grupo muscular para conocer sus
+                    ejercicios recomendados y aprender cómo realizarlos
+                </p>
+
+            </div>
+
+            <div class="selector_musculos">
+
+                <button class="boton_musculo activo" data-musculo="pecho">
+                    Pecho
+                </button>
+
+                <button class="boton_musculo" data-musculo="espalda">
+                    Espalda
+                </button>
+
+                <button class="boton_musculo" data-musculo="piernas">
+                    Piernas
+                </button>
+
+                <button class="boton_musculo" data-musculo="hombros">
+                    Hombros
+                </button>
+
+                <button class="boton_musculo" data-musculo="biceps">
+                    Bíceps
+                </button>
+
+                <button class="boton_musculo" data-musculo="triceps">
+                    Tríceps
+                </button>
+
+                <button class="boton_musculo" data-musculo="abdomen">
+                    Abdomen
+                </button>
+
+            </div>
+
+            <div class="informacion_musculo" id="informacion_musculo"
+                aria-live="polite">
+            </div>
+
+        </section>
+
+        <section class="seccion alterna" id="tipos_entrenamiento">
+
+            <div class="titulo_seccion">
+
+                <span>TIPOS DE ENTRENAMIENTO</span>
+
+                <h2>Formas de entrenar</h2>
+
+                <p>
+                    Existen diferentes formas de entrenar dependiendo
+                    de tus objetivos
+                </p>
+
+            </div>
+
+            <div class="tarjetas">
+
+                <article>
+
+                    <h3>Heavy Duty</h3>
+
+                    <p>
+                        Es un método de entrenamiento popularizado por
+                        Mike Mentzer. Se caracteriza por realizar pocas
+                        series de trabajo con una intensidad muy alta,
+                        normalmente llegando al fallo muscular.
+                        También le da mucha importancia al descanso
+                        y a la recuperación entre entrenamientos
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Powerlifting</h3>
+
+                    <p>
+                        Es un deporte de fuerza que se enfoca en tres
+                        movimientos principales: sentadilla, press de
+                        banca y peso muerto. Su objetivo es levantar
+                        la mayor cantidad de peso posible en estos
+                        ejercicios siguiendo las reglas de competición
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Hipertrofia</h3>
+
+                    <p>
+                        Este tipo de entrenamiento tiene como objetivo
+                        aumentar el tamaño de los músculos. Se utilizan
+                        ejercicios con pesas, máquinas o el propio peso
+                        corporal, buscando aumentar progresivamente
+                        el esfuerzo y el volumen de entrenamiento
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Calistenia</h3>
+
+                    <p>
+                        Es una forma de entrenamiento que utiliza
+                        principalmente el peso corporal. Incluye
+                        ejercicios como dominadas, flexiones, fondos
+                        y sentadillas. Ayuda a desarrollar fuerza,
+                        coordinación y control del cuerpo
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="seccion" id="rutinas">
+
+            <div class="titulo_seccion">
+
+                <span>RUTINAS</span>
+
+                <h2>Elige tu rutina</h2>
+
+                <p>
+                    Elige cuántos días entrenarás y se te mostrará
+                    un plan de entrenamiento
+                </p>
+
+            </div>
+
+            <div class="configuracion_rutina">
+
+                <label for="dias_entrenamiento">
+                    Días de entrenamiento por semana
+                </label>
+
+                <select id="dias_entrenamiento">
+                    <option value="3">3 días</option>
+                    <option value="4">4 días</option>
+                    <option value="5">5 días</option>
+                    <option value="6">6 días</option>
+                </select>
+
+                <button class="boton" id="generar_rutina">
+                    Generar rutina
+                </button>
+
+            </div>
+
+            <div class="resultado_rutina" id="resultado_rutina"
+                aria-live="polite">
+            </div>
+
+            <p class="nota">
+                Las rutinas son ejemplos orientativos.
+                Puedes ajustar los ejercicios según tus objetivos,
+                experiencia y capacidad de recuperación
+            </p>
+
+        </section>
+
+        <section class="seccion alterna" id="consejos">
+
+            <div class="titulo_seccion">
+
+                <span>CONSEJOS</span>
+
+                <h2>Consejos para un entrenamiento responsable</h2>
+
+                <p>
+                    Recomendaciones para desarrollar hábitos saludables
+                    y entrenar de forma segura
+                </p>
+
+            </div>
+
+            <div class="tarjetas">
+
+                <article>
+
+                    <h3>Alimentación</h3>
+
+                    <p>
+                        Mantén una alimentación equilibrada con suficientes
+                        proteínas, carbohidratos y grasas saludables.
+                        Alimentarte correctamente es importante para
+                        conseguir tus objetivos
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Descanso</h3>
+
+                    <p>
+                        Procura dormir entre 7 y 9 horas por noche
+                        si eres adulto. Es importante descansar bien
+                        para recuperarte y poder rendir adecuadamente
+                        en tus entrenamientos
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Hidratación</h3>
+
+                    <p>
+                        Es importantísimo mantenerse hidratado.
+                        Si no tomas suficiente agua, podrías sufrir
+                        mareos, fatiga o incluso desmayarte durante
+                        el entrenamiento, especialmente si hace calor
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Sobrecarga progresiva</h3>
+
+                    <p>
+                        Aumenta gradualmente las repeticiones, el peso
+                        o la dificultad de los ejercicios cuando
+                        puedas realizarlos con buena técnica.
+                        Esto te ayudará a seguir progresando
+                    </p>
+
+                </article>
+
+            </div>
+
+            <div class="errores">
+
+                <h3>Errores comunes</h3>
+
+                <ul>
+                    <li>Levantar más peso del que puedes controlar</li>
+                    <li>Entrenar sin una rutina organizada</li>
+                    <li>Descuidar la técnica por levantar más peso</li>
+                    <li>No descansar lo suficiente</li>
+                    <li>Comparar tu progreso con el de otras personas</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <section id="contacto">
+
+            <h2>Contáctanos</h2>
+
+            <div class="tarjetas dos">
+
+                <article>
+
+                    <h3>Dudas y aclaraciones</h3>
+
+                    <p class="texto_contacto">
+                        Estamos para ayudarte. Envíanos tus preguntas
+                        sobre membresías, pagos, horarios o servicios
+                    </p>
+
+                    <form id="formulario">
+
+                        <label for="nombre">Nombre</label>
+
+                        <input type="text" id="nombre" required>
+
+                        <label for="correo">Correo electrónico</label>
+
+                        <input type="email" id="correo" required>
+
+                        <label for="plan">Motivo de consulta</label>
+
+                        <select id="plan">
+                            <option>Información general</option>
+                            <option>Básico</option>
+                            <option>Premium</option>
+                            <option>VIP</option>
+                            <option>Pagos y renovaciones</option>
+                            <option>Horarios e instalaciones</option>
+                            <option>Otras aclaraciones</option>
+                        </select>
+
+                        <label for="mensaje">
+                            Escribe tu duda o aclaración
+                        </label>
+
+                        <textarea id="mensaje" rows="4"
+                            placeholder="¿En qué podemos ayudarte?"
+                            required></textarea>
+
+                        <button class="boton" type="submit">
+                            Consultar por correo
+                        </button>
+
+                        <p id="estado" role="status"></p>
+
+                    </form>
+
+                </article>
+
+                <article class="cuadro_visitanos">
+
+                    <div class="encabezado_contacto">
+
+                        <h3>Visítanos</h3>
+
+                        <div class="botones_redes">
+
+                            <button class="red whatsapp"
+                                data-red="whatsapp"
+                                type="button"
+                                title="WhatsApp"
+                                aria-label="WhatsApp">
+
+                                <i class="fa-brands fa-whatsapp"></i>
+
+                            </button>
+
+                            <button class="red instagram"
+                                data-red="instagram"
+                                type="button"
+                                title="Instagram"
+                                aria-label="Instagram">
+
+                                <i class="fa-brands fa-instagram"></i>
+
+                            </button>
+
+                            <button class="red facebook"
+                                data-red="facebook"
+                                type="button"
+                                title="Facebook"
+                                aria-label="Facebook">
+
+                                <i class="fa-brands fa-facebook"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <p>San Francisco de Campeche, Campeche, México</p>
+                    <p>Entre Perú y Ecuador, edificio blanco enfrente de un castillo</p>
+
+                    <p id="datos_contacto">
+                        Comunícate con nosotros para más información
+                    </p>
+
+                    <p id="estado_redes" role="status"></p>
+
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1876.6627092595268!2d-90.52419187332829!3d19.826179173784205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2smx!4v1797025338680!5m2!1ses!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <h2>GYM<span>PERSONS</span></h2>
+
+        <p>José Alejandro Tun Muñoz</p>
+
+    </footer>
+
+</body>
+</html>

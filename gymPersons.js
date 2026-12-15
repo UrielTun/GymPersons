@@ -1,7 +1,7 @@
 const configuracion = {
-    correo: "al069393@uacam.mx",
+    correo: "jatuno83@gmail.com",
     telefono: "",
-    whatsapp: "https://wa.me/529811756861",
+    whatsapp: "https://wa.me/529811933100",
     instagram: "https://www.instagram.com/jatotun/",
     facebook: "https://www.facebook.com/jato.tun",
     analytics: "G-W4BCJRYEK1"

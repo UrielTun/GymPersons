@@ -4,7 +4,7 @@ const configuracion = {
     whatsapp: "https://wa.me/529811756861",
     instagram: "https://www.instagram.com/jatotun/",
     facebook: "https://www.facebook.com/jato.tun",
-    analytics: ""
+    analytics: "G-W4BCJRYEK1"
 };
 
 const menu = document.getElementById("menu");
